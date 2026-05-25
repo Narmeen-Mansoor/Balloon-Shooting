@@ -1,0 +1,6 @@
+{
+  "name": "Archery Balloon Pop",
+  "description": "An exciting archery arcade game where you shoot arrows to pop colorful balloons across increasingly challenging levels. Enjoy real-time physics, particle explosions, and high score tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
